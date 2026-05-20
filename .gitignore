@@ -1,0 +1,4 @@
+node_modules/
+database/portfolio.db
+database/portfolio.db-wal
+database/portfolio.db-shm
